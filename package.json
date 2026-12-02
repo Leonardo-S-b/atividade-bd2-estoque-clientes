@@ -1,0 +1,14 @@
+{
+  "name": "atividade-bd2-estoque-clientes",
+  "version": "1.0.0",
+  "description": "Aplicação de terminal para estoque e clientes usando MySQL e MongoDB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0",
+    "mysql2": "^3.15.0",
+    "prompt-sync": "^4.2.0"
+  }
+}
